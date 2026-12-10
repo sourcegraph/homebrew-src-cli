@@ -5,20 +5,20 @@
 class SrcCli < Formula
   desc "Sourcegraph CLI"
   homepage "https://sourcegraph.com/"
-  version "8.2.0"
+  version "8.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sourcegraph/src-cli/releases/download/8.2.0/src-cli_8.2.0_darwin_amd64.tar.gz"
-      sha256 "bc70414f3d4b6bb55d93c1440dc54718df2f5516ef45f2f0225d5f62d94b7fa2"
+      url "https://github.com/sourcegraph/src-cli/releases/download/8.3.0/src-cli_8.3.0_darwin_amd64.tar.gz"
+      sha256 "97773aaf9565801b36b4cf47e46c32f92eef65f495653faf9d8478d1f084adc9"
 
       def install
         bin.install "src"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sourcegraph/src-cli/releases/download/8.2.0/src-cli_8.2.0_darwin_arm64.tar.gz"
-      sha256 "3eaf471f01b75f80eeced3c97f76af82fafe1d3e6c366ce21ec49b48e90d604e"
+      url "https://github.com/sourcegraph/src-cli/releases/download/8.3.0/src-cli_8.3.0_darwin_arm64.tar.gz"
+      sha256 "b679c56ee4da90e753fbcec11817f44b28c765445d721148c30330e05f926629"
 
       def install
         bin.install "src"
@@ -28,15 +28,15 @@ class SrcCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/sourcegraph/src-cli/releases/download/8.2.0/src-cli_8.2.0_linux_amd64.tar.gz"
-      sha256 "c31a76461655cc6d10333cd1806c4ee2ee56cdc3e6afc83287a30cddd45547eb"
+      url "https://github.com/sourcegraph/src-cli/releases/download/8.3.0/src-cli_8.3.0_linux_amd64.tar.gz"
+      sha256 "77235ee65bec40aa70ebbfd18fdc60c7e8a2445e230002b77e1a676a612c71fc"
       def install
         bin.install "src"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/sourcegraph/src-cli/releases/download/8.2.0/src-cli_8.2.0_linux_arm64.tar.gz"
-      sha256 "8ffb67f862c10cf00219db4a4ee0b2eead9ae9b39cdc93c4c2f8e9e350fa385a"
+      url "https://github.com/sourcegraph/src-cli/releases/download/8.3.0/src-cli_8.3.0_linux_arm64.tar.gz"
+      sha256 "80c91887638b9502fc4d3628ec5e507dd342d3e616d3fefaeb7ebaacd4148e7d"
       def install
         bin.install "src"
       end
